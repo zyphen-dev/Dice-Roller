@@ -30,7 +30,7 @@ android {
 
     signingConfigs {
         create("release") {
-            storeFile = file(appSigningProperties.getProperty("storeFile") as String)
+            storeFile = File(rootDir, appSigningProperties.getProperty("storeFile") as String)
             storePassword = appSigningProperties.getProperty("storePassword") as String
             keyAlias = appSigningProperties.getProperty("keyAlias") as String
             keyPassword = appSigningProperties.getProperty("keyPassword") as String
